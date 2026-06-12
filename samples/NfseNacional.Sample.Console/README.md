@@ -6,7 +6,7 @@ Exemplo de uso do pacote `NfseNacional` via aplicação console. Demonstra emiss
 
 - .NET 8 SDK
 - Certificado digital A1 (`.pfx`) válido para o CNPJ prestador
-- Acesso à internet (endpoint `https://hom.sefin.nfse.gov.br`)
+- Acesso à internet (endpoint `https://sefin.producaorestrita.nfse.gov.br`)
 
 ## Configuração
 

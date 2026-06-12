@@ -10,7 +10,7 @@ public sealed class NfseEndpointResolver
     public const string UrlProducaoPadrao = "https://sefin.nfse.gov.br";
 
     /// <summary>URL base padrão de homologação.</summary>
-    public const string UrlHomologacaoPadrao = "https://hom.sefin.nfse.gov.br";
+    public const string UrlHomologacaoPadrao = "https://sefin.producaorestrita.nfse.gov.br";
 
     private readonly string _baseUrl;
 

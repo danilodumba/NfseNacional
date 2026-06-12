@@ -13,8 +13,8 @@
   <!-- Metadados comuns (PackageId/Description ficam no projeto empacotável) -->
   <PropertyGroup>
     <Authors>Danilo Dumba</Authors>
-    <Company>Danilo Dumba</Company>
-    <Version>0.1.0</Version>
+    <Company>DDS.TEC</Company>
+    <Version>1.0.1</Version>
   </PropertyGroup>
 
 </Project>

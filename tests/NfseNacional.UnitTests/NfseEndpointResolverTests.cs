@@ -10,8 +10,8 @@ public class NfseEndpointResolverTests
     public void Homologacao_UsaUrlPadrao()
     {
         var r = new NfseEndpointResolver(AmbienteNfse.Homologacao);
-        r.BaseUrl.Should().Be("https://hom.sefin.nfse.gov.br");
-        r.Emissao().Should().Be("https://hom.sefin.nfse.gov.br/SefinNacional/nfse");
+        r.BaseUrl.Should().Be("https://sefin.producaorestrita.nfse.gov.br");
+        r.Emissao().Should().Be("https://sefin.producaorestrita.nfse.gov.br/SefinNacional/nfse");
         r.ConsultaNfse("ABC").Should().EndWith("/SefinNacional/nfse/ABC");
         r.Eventos("ABC").Should().EndWith("/SefinNacional/nfse/ABC/eventos");
     }
