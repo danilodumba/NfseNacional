@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NfseNacional/NfseNacional.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/NfseNacional.Sample.Console/NfseNacional.Sample.Console.csproj" />
+    <Project Path="samples/NfseNacional.Sample.AspNetCore/NfseNacional.Sample.AspNetCore.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NfseNacional.UnitTests/NfseNacional.UnitTests.csproj" />
+    <Project Path="tests/NfseNacional.IntegrationTests/NfseNacional.IntegrationTests.csproj" />
+  </Folder>
+</Solution>
